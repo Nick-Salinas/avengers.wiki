@@ -2,4 +2,4 @@
 Bienvenido a la wiki de los Avengers
 
 ### Instalación
-Pasos para la [instalación](#)
+Pasos para la [instalación](instalación)
